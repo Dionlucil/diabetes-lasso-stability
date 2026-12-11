@@ -1,0 +1,11 @@
+,"selected, lambda_min","selected, lambda_1se","kept on full data, lambda_min","kept on full data, lambda_1se"
+AGE,0.83,0.036,False,False
+SEX,1.0,0.61,True,True
+BMI,1.0,1.0,True,True
+BP,1.0,0.996,True,True
+S1,0.874,0.096,True,False
+S2,0.592,0.1,False,False
+S3,0.816,0.962,True,True
+S4,0.71,0.126,False,False
+S5,1.0,1.0,True,True
+S6,0.888,0.388,True,False

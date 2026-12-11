@@ -1,0 +1,6 @@
+model,R2_mean,R2_sd,RMSE_mean,vars_mean
+null (mean),0.0,0.0,77.041,0.0
+"OLS, 10 variables",0.489,0.081,54.85,10.0
+"ridge, CV lambda",0.487,0.078,54.95,10.0
+"lasso, lambda_min",0.486,0.078,55.016,8.12
+"lasso, lambda_1se",0.457,0.062,56.639,4.44
